@@ -9,12 +9,14 @@ A beautiful picture has a great impact on photo throws. It can change the whole 
 
 With the help of digital photography, now the manufacturers transform the pictures into amazing photo throws. Making a photo throw is a very sophisticated matter, so the whole process will be kept on under a serious observation. It really does not matter that if the picture is lower resolution or if it is simply black and white. Usually, the image to make corrections, adjustments and to fine tune the image allows designers to work with most images.
 http://www.bagsoflove.co.uk/images/blankets/photo-blanket-montage.jpg
+
 Search for an Experienced Manufacturer: 
 
 If you want to make a photo blanket, you need to search for an experienced manufacturer. But before placing the order, make sure the company who designs your photo blanket employees are skilled and experienced designers. These creators can analyze a picture and make the necessary adjustments to assure the image transforms into amazing looking photo blanket. Experienced manufacturers make the blanket very carefully.
 Hence, not everyone who sells photo blankets does it that way. Some simply take whatever photo, scan into the computer and start the waving process. The product will be absolutely depending on how good the initial, untouched image was. The finished product might be great or it might not.
 
 Why take chances? 
+
 http://www.bagsoflove.co.uk/images/blankets/h-blanket-detail-l_l.jpg
 
 Making a photo blanket is not an easy process. If you hire an experienced artist for this, you have to pay a handsome price for this. Everybody wants an experienced designer to make the blanket. So before placing the order you need to make sure to check the photo, artwork, or other necessary initiatives for the blanket. This is the only way to go. This allows even old, grainy black and white photos to be transformed into brilliant photo blankets. 
