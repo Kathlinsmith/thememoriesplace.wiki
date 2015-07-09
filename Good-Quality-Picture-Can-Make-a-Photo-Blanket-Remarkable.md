@@ -17,7 +17,7 @@ Hence, not everyone who sells photo blankets does it that way. Some simply take 
 
 Why take chances? 
 
-http://www.bagsoflove.co.uk/images/blankets/h-blanket-detail-l_l.jpg
+www.thememoriesplace.com/assets/images/banner3.jpg
 
 Making a photo blanket is not an easy process. If you hire an experienced artist for this, you have to pay a handsome price for this. Everybody wants an experienced designer to make the blanket. So before placing the order you need to make sure to check the photo, artwork, or other necessary initiatives for the blanket. This is the only way to go. This allows even old, grainy black and white photos to be transformed into brilliant photo blankets. 
 
