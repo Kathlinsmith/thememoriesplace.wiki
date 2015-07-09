@@ -14,7 +14,7 @@ With the help of digital photography, now the manufacturers transform the pictur
 Search for an Experienced Manufacturer: 
 
 If you want to make a photo blanket, you need to search for an experienced manufacturer. But before placing the order, make sure the company who designs your photo blanket employees are skilled and experienced designers. These creators can analyze a picture and make the necessary adjustments to assure the image transforms into amazing looking photo blanket. Experienced manufacturers make the blanket very carefully.
-Hence, not everyone who sells photo blankets does it that way. Some simply take whatever photo, scan into the computer and start the waving process. The product will be absolutely depending on how good the initial, untouched image was. The finished product might be great or it might not.
+Hence, not everyone who sells  does it that way. Some simply take whatever photo, scan into the computer and start the waving process. The product will be absolutely depending on how good the initial, untouched image was. The finished product might be great or it might not.
 ![](http://www.thememoriesplace.com/assets/images/banner7.jpg)
 Why take chances? 
 
